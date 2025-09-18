@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Zut</title>
+</head>
+<body>
+  <h1 id="message"></h1>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const msg = params.get("msg") || "Ceci est une arnaque ._.";
+    document.getElementById("message").textContent = msg;
+  </script>
+</body>
+</html>
